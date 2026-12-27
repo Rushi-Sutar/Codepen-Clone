@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 body{
-    max-width: 1376px;
+    max-width: auto;
     margin: 0 auto;
     scroll-behavior: smooth;
 }
